@@ -8,4 +8,4 @@ The UI is in Tk:
 
 The label generated (this didn't scan well, it looks better on paper):
 
-![Sample Label](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/label.p)
+![Sample Label](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/label.png)
