@@ -1,6 +1,8 @@
+***This is currently not cross-platform***  It uses `lpstat -a` to get a list of printers on the system, which only works on Linux (and possibly OSX).  
+
 This code tries to create a BISG compliant Shipping label (common carrier, not UPS) to print to a Zebra thermal label printer (in ZPL, a specific language to that type of printer).
 
-The SHIP FROM data is in the file, you can edit those lines to change the default (or just keep changing them every time you launch the program).  You'll also want to change the **$company_code** variable if you have an assigned company code from the UCC/EAN/GS1 group.  You need to change ***$zebra_printer*** to the name of the actual printer on your system.
+The SHIP FROM data is in the file, you can edit those lines to change the default (or just keep changing them every time you launch the program).  You'll also want to change the **$company_code** variable if you have an assigned company code from the UCC/EAN/GS1 group.  It will try to find a printer named /zebra/ on your system and select it, but it may guess wrong.
 
 The UI is in Tk:
 
