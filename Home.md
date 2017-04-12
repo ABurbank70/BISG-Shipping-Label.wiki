@@ -14,4 +14,10 @@ The label generated (this didn't scan well, it looks better on 4x6 thermal stock
 
 ## Requirements
 
-Tk, Printer, DBI (and libdbd_sqlite3).  You'll also need a Zebra type thermal printer - or at least one that understands ZPL - installed on your system as a RAW (or generic) device.  
++ Tk
++ Printer 
++ DBI (and libdbd_sqlite3)
++ List::Util 'first'
++ Time::Piece
++ You'll also need a Zebra type thermal printer - or at least one that understands ZPL - installed on your system as a RAW (or generic) device.  
++ Linux or OSX operating system, my printer-chooser doesn't work on WIN32
