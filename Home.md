@@ -21,3 +21,7 @@ The label generated (this didn't scan well, it looks better on 4x6 thermal stock
 + Time::Piece
 + You'll also need a Zebra type thermal printer - or at least one that understands ZPL - installed on your system as a RAW (or generic) device.  
 + Linux or OSX operating system, my printer-chooser doesn't work on WIN32
+
+## Database
+
+A `shipping.db` sqlite3 database will be created in the same directory as the program.  It's used to store the SSCC incremental number.  It also will store a record of the labels printed.  At some point, I'll write a front end to that to display the data.  In the mean time: `sqlite3 shipping.db` and `.dump` are your friends.
