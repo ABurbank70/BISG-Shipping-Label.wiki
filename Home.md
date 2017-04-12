@@ -4,7 +4,7 @@ The SHIP FROM data is in the file, you can edit those lines to change the defaul
 
 The UI is in Tk:
 
-![Screenshot](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/Shipping_small.png)
+![Screenshot](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/Shipping_small_2.png)
 
 The label generated (this didn't scan well, it looks better on paper):
 
