@@ -8,7 +8,7 @@ The UI is in Tk:
 
 ![Screenshot](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/Shipping_small_2.png)
 
-The label generated (this didn't scan well, it looks better on paper):
+The label generated (this didn't scan well, it looks better on 4x6 thermal stock):
 
 ![Sample Label](https://github.com/ABurbank70/BISG-Shipping-Label/blob/master/label.png)
 
